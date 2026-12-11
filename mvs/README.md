@@ -52,7 +52,7 @@ python colmap2dtu.py --scene fern --colmap_output_dir ./raw_images_resized
 
 ## 5. Get the refined depth maps by finetune the MVS network
 
-Download the pretrained MVS network weights [here](https://drive.google.com/drive/folders/189nUV9_9YM_0bLW1Y97SQ1nK_EVpxGW6?usp=sharing) and put it under `./checkpoints/DTU_trained.pth`
+Download the pretrained MVS network weights [here](https://huggingface.co/datasets/zuoym15/SNP-artifacts/resolve/main/SNP_data/DTU_trained.pth) and put it under `./checkpoints/DTU_trained.pth`
 
 Run
 

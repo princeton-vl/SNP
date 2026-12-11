@@ -23,11 +23,11 @@ pip install opencv-python==4.5.3.56 lpips==0.1.4 moviepy
 Note: you will need a NVIDIA GPU with at least 11 GB memory to run the pre-trained checkpoints on LLFF and 48GB memory (we use A6000) to fully reproduce our results in the paper.
 
 # Prepare the Datasets
-You can find the pre-processed DTU and LLFF datasets in the [Google Drive link](https://drive.google.com/drive/folders/189nUV9_9YM_0bLW1Y97SQ1nK_EVpxGW6?usp=sharing).
+You can find the pre-processed DTU and LLFF datasets in the [Hugging Face link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/tree/main/SNP_data).
 
-TanksAndTemples (TNT) dataset is under this [link](https://drive.google.com/file/d/1ZH1zTbl6c5QtTJyxfTG1toVEPSkdSwXz/view?usp=share_link).
+TanksAndTemples (TNT) dataset is under this [link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/resolve/main/viewsyn_backup/TNT_dataset.zip).
 
-For the NeRF-Synthetic(SYNMVS) dataset, download from the [original release](https://drive.google.com/drive/folders/1JDdLGDruGNXWnM1eqY1FNL9PlStjaKWi?usp=sharing). 
+For the NeRF-Synthetic (SYNMVS) dataset, download `nerf_synthetic.zip` from this [public Hugging Face mirror](https://huggingface.co/datasets/YouLiXiya/nerf/resolve/main/nerf_synthetic.zip) of the [NeRF dataset](https://github.com/bmild/nerf). Extract the archive and place its `nerf_synthetic` directory at `./data/nerf-synthetic` (note the hyphen), so that scene directories such as `lego` are directly inside it.
 
 Put the raw data and depths under `./data`.
 
@@ -52,13 +52,13 @@ The datasets should have the following structure:
 # Evaluate the Pre-trained Models
 The easiest way to get started is to try our pre-trained checkpoints.
 
-You can find the saved checkpoints/pointclouds in the [Google Drive link](https://drive.google.com/drive/folders/189nUV9_9YM_0bLW1Y97SQ1nK_EVpxGW6?usp=sharing).
+You can find the saved checkpoints/pointclouds in the [Hugging Face link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/tree/main/SNP_data).
 
 Put the downloaded `*.pth` and `*.pt` under `./saved_checkpoints` and `./saved_pointclouds`, respectively.
 
-For the TNT dataset, the checkpoints and pointclouds are in [this link](https://drive.google.com/drive/folders/1GVO5v8XZO0Navh50eIvpiYAYbvr56g6K?usp=share_link) and [this link](https://drive.google.com/file/d/1eSVGHC6NFr06rW0xbR94b1wytntSbDqm/view?usp=share_link), respectively.
+For the TNT dataset, the checkpoints and pointclouds are in [this link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/tree/main/viewsyn_backup/TNT_checkpoints) and [this link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/resolve/main/viewsyn_backup/TNT_pointclouds.zip), respectively.
 
-For the NeRF-Synthetic(SYNMVS) dataset, the checkpoints and pointclouds are in [this link](https://drive.google.com/drive/folders/15xm9s39n0DNo6NhABNmrvOB3MVDsRxmK?usp=sharing) and [this link](https://drive.google.com/file/d/1OZqfn4jzonz2MOMx9xNctR1WrByFa1vB/view?usp=share_link), respectively.
+For the NeRF-Synthetic(SYNMVS) dataset, the checkpoints and pointclouds are in [this link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/tree/main/viewsyn_backup/snp_checkpoints/SYNMVS) and [this link](https://huggingface.co/datasets/zuoym15/SNP-artifacts/resolve/main/viewsyn_backup/SYNMVS.zip), respectively.
 
 The checkpoints' file size could be large. Therefore, you can download the checkpoints on each individual scenes separately, but please put them following this structure:
 
